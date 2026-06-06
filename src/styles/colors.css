@@ -1,0 +1,110 @@
+/* ============================================================
+   SmartUp Visa — Color Tokens
+   Base palette + semantic aliases.
+   Ink (deep navy) base, warm Gold + Emerald accents, warm neutrals.
+   ============================================================ */
+
+:root {
+  /* ---- Ink / Navy (primary brand base) ---- */
+  --ink-950: #08111C;
+  --ink-900: #0B1623;
+  --ink-800: #0E1B2C;
+  --ink-700: #16273C;
+  --ink-600: #20364F;
+  --ink-500: #324B66;
+  --ink-400: #4D637E;
+  --ink-300: #7A8DA3;
+
+  /* ---- Gold (warm primary accent) ---- */
+  --gold-700: #946B22;
+  --gold-600: #B08433;
+  --gold-500: #C9A14A;
+  --gold-400: #D9B86C;
+  --gold-300: #E5CD93;
+  --gold-200: #ECDCB4;
+  --gold-100: #F4EAD2;
+  --gold-50:  #FAF4E6;
+
+  /* ---- Emerald (trust / success accent) ---- */
+  --emerald-800: #103D31;
+  --emerald-700: #155041;
+  --emerald-600: #1F6E55;
+  --emerald-500: #2E8B6B;
+  --emerald-400: #5AA98C;
+  --emerald-200: #BFE0D2;
+  --emerald-100: #DCEEE6;
+  --emerald-50:  #EAF4EF;
+
+  /* ---- Warm neutrals (paper + sand) ---- */
+  --paper:    #F8F5EF;  /* default page background, warm cream */
+  --paper-2:  #F1ECE2;  /* recessed / alt sections */
+  --sand-100: #EFE9DD;
+  --white:    #FFFFFF;
+
+  /* ---- Cool grays (text + lines, faint navy cast) ---- */
+  --gray-900: #14202E;
+  --gray-800: #25323F;
+  --gray-700: #3C4756;
+  --gray-600: #515D6C;
+  --gray-500: #6B7686;
+  --gray-400: #97A0AC;
+  --gray-300: #C4CBD4;
+  --gray-200: #E2E6EB;
+  --gray-100: #EFF1F4;
+  --gray-50:  #F6F7F9;
+
+  /* ---- Functional hues ---- */
+  --clay-600:   #9E3D2A;  /* danger, warm brick red (stays on-brand) */
+  --clay-500:   #B4452F;
+  --clay-50:    #F8ECE8;
+  --azure-600:  #2E5A86;  /* info, muted navy-blue */
+  --azure-50:   #EAF1F7;
+
+  /* ============================================================
+     SEMANTIC ALIASES — reference these in components, not raw scale.
+     ============================================================ */
+
+  /* Brand */
+  --brand-primary:        var(--ink-800);
+  --brand-primary-strong: var(--ink-900);
+  --brand-accent:         var(--gold-500);
+  --brand-accent-strong:  var(--gold-600);
+  --brand-secondary:      var(--emerald-600);
+
+  /* Surfaces */
+  --surface-page:    var(--paper);
+  --surface-alt:     var(--paper-2);
+  --surface-card:    var(--white);
+  --surface-inverse: var(--ink-800);
+  --surface-sunken:  var(--gray-50);
+
+  /* Text */
+  --text-strong:    var(--gray-900);
+  --text-body:      var(--gray-700);
+  --text-muted:     var(--gray-500);
+  --text-faint:     var(--gray-400);
+  --text-on-dark:   #EEF1F4;
+  --text-on-dark-muted: #A9B6C5;
+  --text-accent:    var(--gold-600);
+  --text-link:      var(--emerald-700);
+
+  /* Borders / dividers */
+  --border-subtle:  var(--gray-200);
+  --border-default: var(--gray-300);
+  --border-strong:  var(--gray-400);
+  --border-onDark:  rgba(255,255,255,0.14);
+  --border-gold:    var(--gold-300);
+
+  /* Functional */
+  --success:    var(--emerald-600);
+  --success-bg: var(--emerald-50);
+  --warning:    var(--gold-600);
+  --warning-bg: var(--gold-50);
+  --danger:     var(--clay-500);
+  --danger-bg:  var(--clay-50);
+  --info:       var(--azure-600);
+  --info-bg:    var(--azure-50);
+
+  /* Focus ring */
+  --focus-ring: color-mix(in oklab, var(--gold-500) 60%, white);
+}

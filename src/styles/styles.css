@@ -1,0 +1,56 @@
+/* ============================================================
+   SmartUp Visa — Design System entry point + site globals
+   ============================================================ */
+
+@import "./fonts.css";
+@import "./colors.css";
+@import "./typography.css";
+@import "./spacing.css";
+@import "./base.css";
+
+body {
+  margin: 0;
+  background: var(--paper);
+}
+
+/* Persian: swap every font token to Vazirmatn so FA renders correctly */
+html[lang="fa"] body {
+  font-family: var(--font-fa);
+}
+html[lang="fa"] h1,
+html[lang="fa"] h2,
+html[lang="fa"] h3,
+html[lang="fa"] h4,
+html[lang="fa"] blockquote {
+  font-family: var(--font-fa);
+  font-weight: 700;
+  letter-spacing: 0 !important;
+}
+/* mono eyebrows / labels: Vazirmatn (mono Latin font has no Persian glyphs) */
+html[lang="fa"] [style*="--font-mono"],
+html[lang="fa"] .su-eyebrow {
+  font-family: var(--font-fa) !important;
+}
+html[lang="fa"] {
+  line-height: 1.7;
+}
+
+/* Mirror directional icons in RTL */
+[dir="rtl"] .su-flip-rtl {
+  transform: scaleX(-1);
+}
+
+@media (max-width: 860px) {
+  .su-hero-grid,
+  .su-footer-grid {
+    grid-template-columns: 1fr !important;
+  }
+  .su-navlinks,
+  .su-signin {
+    display: none !important;
+  }
+}
+
+.lucide {
+  stroke-width: 1.8;
+}

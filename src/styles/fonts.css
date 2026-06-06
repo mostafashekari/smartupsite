@@ -1,0 +1,16 @@
+/* ============================================================
+   SmartUp Visa — Web Fonts
+   Loaded from Google Fonts CDN.
+   NOTE: These are CDN-hosted, not self-hosted binaries. If you
+   need offline/self-hosted fonts, drop the .woff2 files into
+   assets/fonts/ and replace the @import below with @font-face
+   rules pointing at them.
+
+   Spectral        — editorial display serif (Latin / EN)
+   Hanken Grotesk  — humanist UI/body sans (Latin / EN)
+   IBM Plex Mono   — mono eyebrows / data labels (Latin / EN)
+   Vazirmatn       — Persian/Arabic web font (RTL / FA), full weight range
+   ============================================================ */
+
+@import url("https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&family=Hanken+Grotesk:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap");
